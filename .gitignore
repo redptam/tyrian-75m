@@ -8,11 +8,15 @@ __pycache__/
 
 # Weights & Biases
 wandb/
+wandb/
 
 # Data and Checkpoints (symlinked or local)
 data/
+data
 checkpoints/
+checkpoints
 hf_export/
+hf_export
 
 # Environment variables
 .env
@@ -20,3 +24,9 @@ hf_export/
 # OS specific files
 .DS_Store
 Thumbs.db
+
+# Other
+Condiments
+notes.txt
+recipe-small.txt
+recipe.txt
