@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Weights & Biases
+wandb/
+
+# Data and Checkpoints (symlinked or local)
+data/
+checkpoints/
+hf_export/
+
+# Environment variables
+.env
+
+# OS specific files
+.DS_Store
+Thumbs.db
